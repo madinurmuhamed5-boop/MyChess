@@ -1,2 +1,0 @@
-# MadiChess
-madiChess project
